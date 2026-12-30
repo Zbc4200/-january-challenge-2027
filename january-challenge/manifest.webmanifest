@@ -1,7 +1,8 @@
 {
+  "id": "https://zbc4200.github.io/-january-challenge-2027/january-challenge/",
   "name": "January Challenge 2027",
-  "short_name": "Jan Challenge",
-  "start_url": "./",
+  "short_name": "January Challenge",
+  "start_url": "./?v=jan2027",
   "scope": "./",
   "display": "standalone",
   "background_color": "#101113",
