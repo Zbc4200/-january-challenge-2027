@@ -1,0 +1,18 @@
+{
+  "name": "January Challenge 2027",
+  "short_name": "Jan Challenge",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101113",
+  "theme_color": "#111214",
+  "description": "Følg dine armbøjninger, styrkepas og kropsmålinger i januar 2027.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
