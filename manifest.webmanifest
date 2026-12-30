@@ -1,12 +1,12 @@
 {
-  "name": "January Challenge 2027",
-  "short_name": "Jan Challenge",
+  "name": "Kasper Challenge 2027",
+  "short_name": "Kasper 2027",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#101113",
-  "theme_color": "#111214",
-  "description": "Følg dine armbøjninger, styrkepas og kropsmålinger i januar 2027.",
+  "background_color": "#0b100e",
+  "theme_color": "#0b100e",
+  "description": "Følg Kasper Challenge 2027: styrke, løb, vandring, kropsmål og oplevelser.",
   "icons": [
     {
       "src": "icon.svg",
